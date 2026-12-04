@@ -67,3 +67,19 @@ lists
 
 Checkpoint 3:
 
+=== Checkpoint 5: Activity Log ===
+What the program does:
+This program fetches earthquake data from the USGS Earthquake API (minmagnitude 6,
+limit 5) and presents a text menu for viewing counts, listing locations, searching
+by keyword, filtering, checking extremes, and managing an activity log. Activity
+is recorded with timestamps to activity_log.txt using append mode ("a"), viewed
+using read mode ("r") with safe handling if the log file does not exist yet, and
+cleared using write mode ("w"). activity_log.txt is ignored via .gitignore so
+each team member keeps their own local log.
+
+How to run it:
+1. Make sure Python 3 and the `requests` library are installed (`pip install requests`).
+2. Ensure `project.py` and `file_utils.py` are in the same folder.
+3. Run `python project.py` (or `python3 project.py`) from the terminal.
+4. Choose menu options `1`–`5` to explore the earthquake data, option `6` to view
+   `activity_log.txt`, option `7` to clear the log, or `0` to quit.
